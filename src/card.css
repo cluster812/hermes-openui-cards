@@ -1,0 +1,13 @@
+[data-openui-source] { display: none !important; }
+.openui-card-panel {
+  margin: 0.5rem 0;
+  padding: var(--openui-space-l);
+  border: 1px solid var(--openui-border-default);
+  border-radius: var(--openui-radius-2xl);
+  background: var(--openui-foreground);
+}
+/* Columns and table cells stretch their children. */
+.openui-card-panel .openui-button-base { justify-content: center; }
+.openui-card-panel .openui-tag { width: fit-content; }
+/* The transcript would tint its nested code as inline code. */
+.openui-card-panel .openui-code-block-wrapper code { background: transparent !important; }

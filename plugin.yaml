@@ -1,0 +1,9 @@
+name: openui-cards
+manifest_version: 2
+version: 0.2.0
+description: >
+  Lets the agent answer with live OpenUI cards, charts, tables and forms in Hermes Desktop chats.
+  OpenUI and the skill that teaches its syntax are included.
+author: Ashish
+license: MIT
+tags: [desktop, ui, openui, charts, forms]
