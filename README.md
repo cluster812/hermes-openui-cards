@@ -10,7 +10,7 @@ There is nothing else to install and no API key.
 ## Install
 
 ```bash
-hermes plugins install cluster812/openui-cards --enable
+hermes plugins install cluster812/hermes-openui-cards --enable
 ```
 
 Then restart Hermes Desktop.
